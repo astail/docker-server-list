@@ -1,3 +1,5 @@
 .env
 .playwright-mcp/
 *.png
+# README に載せるサンプルデータの画面だけは追跡する
+!docs/screenshot.png
