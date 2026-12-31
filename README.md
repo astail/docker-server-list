@@ -7,6 +7,11 @@ Docker ホストで動いているものを 1 画面で棚卸しする、**閲�
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
+![ダッシュボードの画面例。上から順に、CPU やメモリなどの合計、開けるサービスのタイル、compose プロジェクトごとのコンテナ一覧](docs/screenshot.png)
+
+画面はサンプルデータです。`webhook-api-1` の行をクリックして詳細を開いた状態を写しています。
+各表示の意味は「[画面の見方](#画面の見方)」にあります。
+
 - **アクセス** — LAN から開けるサービスをタイルで一覧。クリックで飛べる
 - コンテナ名 / compose プロジェクト・サービス / イメージ
 - ポート（ホスト公開・localhost のみ・コンテナ内部のみ を区別）
